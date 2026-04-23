@@ -8,7 +8,7 @@
 	convertWarningsToExceptions="true"
 >
 	<testsuites>
-		<testsuite name="plugin-name">
+		<testsuite name="bastion">
 			<directory prefix="test-" suffix=".php">./</directory>
 		</testsuite>
 	</testsuites>

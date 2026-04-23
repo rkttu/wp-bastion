@@ -1,0 +1,24 @@
+/* Bastion Admin Styles */
+
+.bastion-meta-box .description {
+	color: #646970;
+	font-style: italic;
+}
+
+.bastion-meta-box hr {
+	margin: 1em 0;
+}
+
+.bastion-zone-list {
+	list-style: none;
+	padding: 0;
+	margin: 0.5em 0;
+}
+
+.bastion-zone-list li {
+	margin-bottom: 0.25em;
+}
+
+.bastion-external-panel .components-base-control__help {
+	margin-top: 0.25em;
+}
